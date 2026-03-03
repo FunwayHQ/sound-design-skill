@@ -1,0 +1,18 @@
+{
+  "name": "sound-design",
+  "description": "Expert sound designer skill — synthesis theory, psychoacoustics, patch design, SuperCollider & Web Audio code generation",
+  "version": "1.0.0",
+  "author": "Claude Code Skills",
+  "keywords": [
+    "sound-design",
+    "synthesis",
+    "audio",
+    "supercollider",
+    "web-audio",
+    "synth",
+    "patch",
+    "psychoacoustics",
+    "fm-synthesis",
+    "subtractive-synthesis"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@claude-skills/sound-design",
+  "version": "1.0.0",
+  "description": "Claude Code skill for expert sound design — synthesis theory, psychoacoustics, patch recipes, and runnable SuperCollider/Web Audio code generation",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "sound-design",
+    "synthesis",
+    "audio",
+    "supercollider",
+    "web-audio",
+    "synth",
+    "psychoacoustics",
+    "fm-synthesis",
+    "subtractive-synthesis",
+    "granular",
+    "wavetable",
+    "physical-modeling"
+  ],
+  "author": "Claude Code Skills",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "files": [
+    ".claude-plugin/",
+    "skills/",
+    "LICENSE"
+  ]
+}
